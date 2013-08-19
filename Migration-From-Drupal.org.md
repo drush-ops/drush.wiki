@@ -9,7 +9,7 @@
     * The [issue to fix this stuff](https://drupal.org/node/322626) is nearly five years old.
 
 ## Issue Tracking
-* The Issues on drupal.org left there for posterity. Please copy and paste still relevant ones to out [Github Issues page](https://github.com/drush-ops/drush/issues?state=open). When you do, please close the drupal.org issue as Duplicate and add a link to Github issue.
+* The Issues on drupal.org are left there for posterity. Please copy and paste still relevant ones to the  [Github Issues page](https://github.com/drush-ops/drush/issues?state=open). When you do, please close the drupal.org issue as Duplicate and add a link to Github issue.
 * Code related issues belong on Github. Support issues belong on [Drupal Answers with Drush tag](http://drupal.stackexchange.com/questions/tagged/drush).
 
 ## Development and release numbering changes
