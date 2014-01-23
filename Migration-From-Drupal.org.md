@@ -14,7 +14,7 @@
 
 ## Development and release numbering changes
 * We are now using Pull requests and all the nice things. See [Contributing.md](https://github.com/drush-ops/drush/blob/master/CONTRIBUTING.md)
-* We are now using semantic versioning to number our releases. The current release is [6.0.0](https://github.com/drush-ops/drush/releases/tag/6.0.0).
+* We are now using semantic versioning to number our releases. An example release is [6.2.0](https://github.com/drush-ops/drush/releases/tag/6.2.0).
 
 
 
