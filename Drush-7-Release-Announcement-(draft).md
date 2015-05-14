@@ -2,7 +2,7 @@
 
 * **[Boris shell](http://www.sitepoint.com/say-hello-to-boris-a-better-repl-for-php/)**. Boris is a REPL shell for your Drupal site. Finally, you can do quick experiments in the shell in a bootstrapped Drupal site.
 * **Refactored sql-sync**. Sql-sync has been internally refactored for easier maintenance. The new version has the advantage that you can now sync between two remote sites.
-* **Make**. Make files can now be yaml, in addition to the traditional ini format. In addition, we added a make-convert command to convert from ini format to yaml. A new make-update command resolves the specifications in your makefile to actual versions, similar to a Composer .lock file. This is useful when you need to re-make a codebase.
+* **Make**. Make files can now be yaml, in addition to the traditional ini format. In addition, we added a make-convert command to convert from ini format to yaml. A new make-update command resolves the specifications in your makefile to actual versions, similar to a Composer .lock file. This is useful when you need to re-make a codebase. Shorthand introduced for [download urls](https://github.com/drush-ops/drush/pull/1313).
 
 ### Documentation
 
